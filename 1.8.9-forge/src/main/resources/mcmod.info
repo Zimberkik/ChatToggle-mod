@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "chattoggle",
+    "name": "Chat Toggle",
+    "description": "Toggle chat visibility with a keybind.",
+    "version": "1.0",
+    "mcversion": "1.8.9",
+    "authorList": ["Zimberkik"]
+  }
+]

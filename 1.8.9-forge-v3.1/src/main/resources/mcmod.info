@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "chattoggle",
+    "name": "Chat Toggle",
+    "description": "Clean chat HUD toggle with state persistence. Fully visible when typing.",
+    "version": "3.1",
+    "mcversion": "1.8.9",
+    "logoFile": "chathider.png",
+    "authorList": ["Zimberkik"],
+    "credits": "Developed with the help of an AI bro",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
